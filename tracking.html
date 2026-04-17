@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ShipNow — Tracking</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner container">
+      <a class="brand" href="index.html"><div class="logo">SN</div><span class="brand-title">ShipNow</span></a>
+      <nav class="nav">
+        <button id="hamburgerTrack" class="hamburger" aria-label="Open menu">☰</button>
+        <ul id="navLinksTrack" class="nav-links">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="services.html" class="nav-link">Services</a></li>
+          <li><a href="tracking.html" class="nav-link active">Tracking</a></li>
+          <li><a href="pricing.html" class="nav-link">Pricing</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+        <a class="btn primary" href="contact.html">Contact Support</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="container page-intro fade-in">
+      <h1>Track Your Package</h1>
+      <p class="muted">Enter your tracking number below to see the latest status.</p>
+    </section>
+
+    <section class="container track-area fade-in">
+      <form id="trackForm" class="track-form" onsubmit="return false;">
+        <input id="trackNumber" placeholder="SN12345678" />
+        <button id="trackNow" class="btn primary">Track</button>
+      </form>
+
+      <div id="trackResult" class="track-result small muted">Enter a tracking number and press Track.</div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© 2025 ShipNow</div>
+      <div class="small muted">support@shipnow.example</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

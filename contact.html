@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ShipNow — Contact</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner container">
+      <a class="brand" href="index.html"><div class="logo">SN</div><span class="brand-title">ShipNow</span></a>
+      <nav class="nav">
+        <button id="hamburgerContact" class="hamburger" aria-label="Open menu">☰</button>
+        <ul id="navLinksContact" class="nav-links">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="services.html" class="nav-link">Services</a></li>
+          <li><a href="tracking.html" class="nav-link">Tracking</a></li>
+          <li><a href="pricing.html" class="nav-link">Pricing</a></li>
+          <li><a href="contact.html" class="nav-link active">Contact</a></li>
+        </ul>
+        <a class="btn primary" href="index.html">Home</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="container page-intro fade-in">
+      <h1>Contact Us</h1>
+      <p class="muted">Questions? Need a custom quote? Reach out and we’ll respond fast.</p>
+    </section>
+
+    <section class="container contact-form fade-in">
+      <form id="contactForm" onsubmit="return false;">
+        <label>Name
+          <input id="cName" type="text" required>
+        </label>
+        <label>Email
+          <input id="cEmail" type="email" required>
+        </label>
+        <label>Message
+          <textarea id="cMsg" rows="6" required></textarea>
+        </label>
+        <div class="row">
+          <button id="sendContact" class="btn primary">Send Message</button>
+          <button class="btn ghost" type="reset">Reset</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© 2025 ShipNow</div>
+      <div class="small muted">support@shipnow.example</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
